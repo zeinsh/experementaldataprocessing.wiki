@@ -1,4 +1,4 @@
-## **Part 4: Modeling poly-harmonic signals , spikes and shifting **
+## Part 4: Modeling poly-harmonic signals , spikes and shifting 
 
 In this part , we will : 
 
