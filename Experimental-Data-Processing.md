@@ -1,3 +1,7 @@
+## **Part 4: Modeling poly-harmonic signals , spikes and shifting **
+
+In this part , we will : 
+
 1. create three harmonic signal (sampling) fi(n)=Asin(2PI*f*k*dt)
 
 ![generate three harmonics](https://github.com/zeinsh/experementaldataprocessing/blob/master/figures/c04-01-Generate%20three%20harmonic%20signals.png)
